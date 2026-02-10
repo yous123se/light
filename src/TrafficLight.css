@@ -1,0 +1,44 @@
+.traffic-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.traffic-box {
+  width: 100px;
+  padding: 15px;
+  background-color: #300;
+  border: 3px solid #000;
+  border-radius: 10px;
+}
+
+.light {
+  width: 60px;
+  height: 60px;
+  margin: 10px auto;
+  border-radius: 50%;
+  background-color: #555;
+  opacity: 0.3;
+}
+
+.light.red.active {
+  background-color: red;
+  opacity: 1;
+}
+
+.light.orange.active {
+  background-color: orange;
+  opacity: 1;
+}
+
+.light.green.active {
+  background-color: green;
+  opacity: 1;
+}
+
+button {
+  margin-top: 15px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
